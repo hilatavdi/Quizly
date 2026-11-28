@@ -351,7 +351,11 @@ With the server running, open <http://localhost:8000/tests/>. The 26 tests cover
 
 ## Authors
 
+The requirements specification (SRS), the MVC architecture and the UML sequence diagrams were created by:
+
 - **Hila Tavdi**
 - **Noa Sperling**
 
-Developed as part of the **Software Engineering** course, 2026.
+as part of the **Software Engineering** course, 2026.
+
+The implementation and the UML class diagrams were added after the course, based on this original design.
