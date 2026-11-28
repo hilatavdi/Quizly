@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/Dependencies-none-2EA44F" alt="No dependencies">
 </p>
 
+<p align="center">
+  <a href="https://hilatavdi.github.io/Quizly/"><strong>▶ Try the live demo</strong></a>
+</p>
+
 ---
 
 ## Overview
@@ -323,6 +327,10 @@ js/
 | Students see only their own grades | `ExamExecutionController.getExamHistory()` returns the logged-in student's results only |
 | Passwords and ID numbers are protected | SHA-256 password hashing, and ID numbers are masked in the teacher's view |
 | Data from earlier database versions stays readable | Versioned storage with `migrate()` in `QuizlyDB` |
+
+### Live demo
+
+The app runs on GitHub Pages: **<https://hilatavdi.github.io/Quizly/>**. Click **Load sample data** on the login screen and log in with one of the accounts below. All data stays in your own browser.
 
 ### Running locally
 
